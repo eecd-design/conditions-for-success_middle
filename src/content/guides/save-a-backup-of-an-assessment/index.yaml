@@ -3,7 +3,10 @@ published: true
 dateAdded: 2026-11-30
 featured: false
 type: video
-description: ...
+description: >-
+  Worried about losing your work? This video shows how to download a CSV backup
+  file from the assessment toolbar. Your assessment is only saved in your
+  browser, so a backup keeps it safe if your browser data is cleared.
 topics: []
 external:
   discriminant: false
