@@ -126,6 +126,7 @@ const guides = defineCollection({
 		title: z.string(),
 		published: z.boolean(),
 		dateAdded: z.date(),
+		featured: z.boolean(),
 		order: z.optional(z.number()),
 		type: z.string(),
 		description: z.string(),

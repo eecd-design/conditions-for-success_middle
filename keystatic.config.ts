@@ -760,6 +760,12 @@ export default config({
 					description: 'Defaults to today’s date.',
 					defaultValue: { kind: 'today' },
 				}),
+				featured: fields.checkbox({
+					label: 'Featured',
+					defaultValue: false,
+					description:
+						'When checked, the guide is displayed as a detailed card in the top of the section. When unchecked, the guide is displayed as a list item in the Other Tasks subsection.',
+				}),
 				order: fields.number({
 					label: 'Guide Order',
 					description:
