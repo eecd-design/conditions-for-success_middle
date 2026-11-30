@@ -3,7 +3,11 @@ published: true
 dateAdded: 2026-11-30
 featured: false
 type: video
-description: ...
+description: >-
+  Ready to pick up where you left off? This video shows how to reopen a saved
+  assessment and select the active assessor. Note that if you’re on a different
+  device or browser, you’ll first need to import the assessment from a backup
+  file or save code.
 topics: []
 external:
   discriminant: false
