@@ -6,7 +6,7 @@ order: 1
 type: video
 description: >-
   A video walkthrough of the self-assessment process, followed by how to create
-  and view a report. The video includes chapters.
+  and view a report.
 topics: []
 external:
   discriminant: false
