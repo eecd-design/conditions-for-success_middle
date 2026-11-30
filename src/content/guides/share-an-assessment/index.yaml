@@ -3,7 +3,11 @@ published: true
 dateAdded: 2026-11-30
 featured: false
 type: video
-description: ...
+description: >-
+  Working as a team or using a different device? This video shows how to copy a
+  save code so that you can share an assessment between two devices. Note that
+  the save code is a snapshot and changes don’t sync, so only one person should
+  make changes to an assessment at a time.
 topics: []
 external:
   discriminant: false
